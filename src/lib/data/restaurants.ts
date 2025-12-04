@@ -240,7 +240,7 @@ export function generateTimeSlots(
   if (!restaurant) return [];
 
   const dayOfWeek = new Date(date)
-    .toLocaleDateString("en-US", { weekday: "lowercase" })
+    .toLocaleDateString("en-US", { weekday: "long" })
     .toLowerCase();
   const hours = restaurant.openingHours[dayOfWeek as keyof typeof restaurant.openingHours];
 
